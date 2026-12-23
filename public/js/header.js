@@ -5,9 +5,9 @@ export async function renderHeader(userId) {
   const profile = await fetchProfile(userId);
 
   const greeting = document.querySelector('#greeting');
-  greeting.textContent = `Hi, ${profile.display_name}`;
+  greeting.textContent = `Hi, ${profile.full_name}`;
 
   const avatar = document.querySelector('#avatar');
   avatar.src = profile.avatar_url;
-  avatar.alt = profile.display_name;
+  avatar.alt = profile.full_name;
 }

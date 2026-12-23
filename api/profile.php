@@ -10,7 +10,7 @@ function get_profile(int $userId): array
 
     return [
         'id'           => $user['id'],
-        'display_name' => $user['first_name'] . ' ' . $user['last_name'],
+        'full_name'    => $user['first_name'] . ' ' . $user['last_name'],
         'email'        => $user['email'],
         'avatar_url'   => $user['avatar_url'],
         'plan'         => $user['plan'],
