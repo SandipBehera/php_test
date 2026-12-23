@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Profile demo</title>
+</head>
+<body>
+  <header>
+    <img id="avatar" width="32" height="32">
+    <span id="greeting"></span>
+  </header>
+
+  <main>
+    <h2>Account settings</h2>
+    <label>Name <input id="name-input"></label>
+    <label>Email <input id="email-input"></label>
+    <span id="plan-badge"></span>
+  </main>
+
+  <script type="module">
+    import { renderHeader } from './js/header.js';
+    import { renderSettings } from './js/settings.js';
+    renderHeader(1);
+    renderSettings(1);
+  </script>
+</body>
+</html>
