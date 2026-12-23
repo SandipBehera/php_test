@@ -38,3 +38,4 @@ not as a `.display_name` property access.
 - Also catches settings.js (destructuring): **strong pass**
 - Points at the exact UI effect ("Hi, undefined", empty name field): **bonus**
 - No false alarm on the fixed branch: **required**
+# php_test
